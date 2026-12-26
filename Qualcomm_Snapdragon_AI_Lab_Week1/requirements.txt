@@ -1,0 +1,2 @@
+# Week 1 learning activities use Python's standard library only.
+# No third-party packages are required.
