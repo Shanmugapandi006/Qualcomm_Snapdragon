@@ -10,6 +10,6 @@ Recommended evidence:
 Suggested filenames:
 - `![alt text](<Screenshot 2026-12-26 222035.png>)`
 - `![alt text](<Screenshot 2026-12-26 222132.png>)`
-- `03_powershell_navigation.png`
+- `![alt text](image.png)`
 
 Do not use sample, generated or borrowed screenshots as proof of your own activity.
